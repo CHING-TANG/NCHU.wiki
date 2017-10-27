@@ -1,1 +1,1 @@
-Welcome to the NCHU wiki!
+[Genetic Algorithm](https://github.com/CHING-TANG/NCHU/wiki/Genetic-Algorithm)
